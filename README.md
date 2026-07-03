@@ -84,5 +84,3 @@ The dashboard enables users to monitor expenses, compare budgets with actual spe
 ---
 
 
-
-### ⭐ If you found this project helpful, consider giving it a star on GitHub!
